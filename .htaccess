@@ -11,6 +11,9 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^sastrerialareina\.cl$ [NC]
 RewriteRule ^ https://www.sastrerialareina.cl%{REQUEST_URI} [L,R=301]
 
+# --- Consolidación SEO: /cojines-de-terraza/ fusionada en /terraza/ ---
+RewriteRule ^cojines-de-terraza/?$ /terraza/ [R=301,L]
+
 # --- Trailing slash: /slug → /slug/ ---
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
